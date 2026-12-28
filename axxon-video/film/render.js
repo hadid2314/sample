@@ -2,7 +2,7 @@
 const {chromium}=require('playwright'),{spawn,execFileSync}=require('child_process'),fs=require('fs'),path=require('path'),os=require('os');
 (async()=>{const b=await chromium.launch({args:['--allow-file-access-from-files']}),p=await b.newPage({viewport:{width:1080,height:1920}});
   p.on('pageerror',e=>{console.error(e.message);process.exit(1)});
-  await p.goto('file://'+path.join(__dirname,'film.html'));await p.evaluate(()=>load());
+  await p.goto('file://'+path.join(__dirname,'film.html'));await p.evaluate(()=>load());if(process.env.FILM)await p.addScriptTag({path:path.join(__dirname,process.env.FILM+'.js')});
   const grab=t=>p.evaluate(t=>{draw(t);return document.getElementById('c').toDataURL('image/jpeg',.94).split(',')[1]},t).then(s=>Buffer.from(s,'base64'));
   if(process.argv[2]==='--stills'){let i=0;for(const t of [1.8,5.8,9.6,14,17,21])fs.writeFileSync(path.join(process.argv[3],`s${i++}.jpg`),await grab(t));return b.close()}
   const wav=path.join(os.tmpdir(),'axxon-score.wav');execFileSync('python3',[path.join(__dirname,'sound.py'),wav]);
