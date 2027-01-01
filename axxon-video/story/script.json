@@ -1,0 +1,89 @@
+{
+ "dur": 70,
+ "lines": [
+  {
+   "who": "Clot",
+   "text": "Don't wake him. I've waited nine days for this.",
+   "a": 0,
+   "b": 4.25
+  },
+  {
+   "who": "Clot",
+   "text": "New knee. Flat on his back. Legs not moving. And blood that sits still... starts to set.",
+   "a": 4.496,
+   "b": 13.03
+  },
+  {
+   "who": "Dad",
+   "text": "It's just a cramp, love. Calf's a bit tight. Bit warm.",
+   "a": 13.277,
+   "b": 17.54
+  },
+  {
+   "who": "Clot",
+   "text": "A cramp. That's me, getting bigger.",
+   "a": 17.79,
+   "b": 22.67
+  },
+  {
+   "who": "Clot",
+   "text": "He stands up. The muscle squeezes. And I tear loose.",
+   "a": 22.918,
+   "b": 27.52
+  },
+  {
+   "who": "Clot",
+   "text": "Up the leg. Into the heart. One beat... and it fires me into his lungs.",
+   "a": 27.769,
+   "b": 33.48
+  },
+  {
+   "who": "Dad",
+   "text": "Maya... I can't breathe. It stabs... every time I breathe in.",
+   "a": 33.732,
+   "b": 39.94
+  },
+  {
+   "who": "Maya",
+   "text": "Dad? You're grey. His heart's racing! Somebody help!",
+   "a": 40.193,
+   "b": 44.46
+  },
+  {
+   "who": "Axxon",
+   "text": "His chest sounds clear. That's what scares me.",
+   "a": 44.708,
+   "b": 47.73
+  },
+  {
+   "who": "Maya",
+   "text": "Clear? Then why is he suffocating?",
+   "a": 47.982,
+   "b": 50.52
+  },
+  {
+   "who": "Axxon",
+   "text": "The air is getting in. Something is stopping his blood from reaching it.",
+   "a": 50.765,
+   "b": 54.91
+  },
+  {
+   "who": "Axxon",
+   "text": "Don't walk him. Ring 999. He needs oxygen, a scan, and a drug to stop it growing.",
+   "a": 55.162,
+   "b": 61.33
+  },
+  {
+   "who": "Clot",
+   "text": "Next time... would you know it was me?",
+   "a": 61.582,
+   "b": 64.1
+  },
+  {
+   "who": "Axxon",
+   "text": "You know its name. Say it in the comments.",
+   "a": 64.346,
+   "b": 66.95
+  }
+ ]
+}
