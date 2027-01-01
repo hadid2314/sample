@@ -1,0 +1,71 @@
+{
+ "dur": 47.66,
+ "lines": [
+  {
+   "who": "N",
+   "text": "My uncle nearly stopped his own heart with smoothies.",
+   "a": 0,
+   "b": 3.35
+  },
+  {
+   "who": "O",
+   "text": "Five bananas a day. I am becoming unstoppable.",
+   "a": 3.599,
+   "b": 7.36
+  },
+  {
+   "who": "N",
+   "text": "Small detail. His kidneys don't work properly.",
+   "a": 7.611,
+   "b": 10.75
+  },
+  {
+   "who": "N",
+   "text": "By Friday his legs felt like jelly, and his heart was doing drum solos.",
+   "a": 11,
+   "b": 15.35
+  },
+  {
+   "who": "O",
+   "text": "Is it meant to skip like that?",
+   "a": 15.6,
+   "b": 17.16
+  },
+  {
+   "who": "N",
+   "text": "It is not. We rang 999.",
+   "a": 17.409,
+   "b": 20.25
+  },
+  {
+   "who": "N",
+   "text": "Bananas are full of potassium. Healthy kidneys wee out the extra. His couldn't, so it piled up in his blood.",
+   "a": 20.501,
+   "b": 27.65
+  },
+  {
+   "who": "N",
+   "text": "Your heart runs on tiny electric sparks, and too much potassium scrambles them.",
+   "a": 27.904,
+   "b": 32.51
+  },
+  {
+   "who": "N",
+   "text": "Hospital protected his heart first, then hid the potassium away, then got it out.",
+   "a": 32.762,
+   "b": 37.69
+  },
+  {
+   "who": "O",
+   "text": "So... avocados?",
+   "a": 37.939,
+   "b": 39.76
+  },
+  {
+   "who": "N",
+   "text": "Also no. Kidney trouble? Ask before you change your diet. Send this to a smoothie person.",
+   "a": 40.011,
+   "b": 45.91
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "dur": 50.86,
+ "lines": [
+  {
+   "who": "N",
+   "text": "My brother drank nine glasses of water, and asked for a tenth.",
+   "a": 0,
+   "b": 3.96
+  },
+  {
+   "who": "O",
+   "text": "I'm not thirsty. I'm the Sahara.",
+   "a": 4.215,
+   "b": 6.43
+  },
+  {
+   "who": "N",
+   "text": "He weed all night. His jeans started falling off. We said, nice diet.",
+   "a": 6.681,
+   "b": 12.89
+  },
+  {
+   "who": "N",
+   "text": "Then his breath smelled of pear drops. He was taking huge deep breaths, and we couldn't wake him properly.",
+   "a": 13.138,
+   "b": 19.65
+  },
+  {
+   "who": "N",
+   "text": "We rang 999.",
+   "a": 19.904,
+   "b": 21.53
+  },
+  {
+   "who": "N",
+   "text": "Sugar needs a key to get into your body. The key is insulin. His body stopped making it.",
+   "a": 21.781,
+   "b": 28.21
+  },
+  {
+   "who": "N",
+   "text": "So he was full of sugar, and starving at the same time.",
+   "a": 28.464,
+   "b": 31.95
+  },
+  {
+   "who": "N",
+   "text": "He burned fat instead, which turned his blood acidic. Those big breaths were him blowing the acid out.",
+   "a": 32.203,
+   "b": 39.05
+  },
+  {
+   "who": "N",
+   "text": "Hospital gave him fluids and insulin. He came back.",
+   "a": 39.295,
+   "b": 42.62
+  },
+  {
+   "who": "O",
+   "text": "Can I have a drink?",
+   "a": 42.868,
+   "b": 43.69
+  },
+  {
+   "who": "N",
+   "text": "Always thirsty, always weeing, losing weight? Get checked that day.",
+   "a": 43.941,
+   "b": 49.11
+  }
+ ]
+}

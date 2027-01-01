@@ -1,0 +1,65 @@
+{
+ "dur": 40.84,
+ "lines": [
+  {
+   "who": "N",
+   "text": "My nan couldn't blow out her own birthday candles.",
+   "a": 0,
+   "b": 3.21
+  },
+  {
+   "who": "O",
+   "text": "There's seventy of them. It's a bonfire.",
+   "a": 3.464,
+   "b": 6.23
+  },
+  {
+   "who": "N",
+   "text": "There were three.",
+   "a": 6.483,
+   "b": 6.87
+  },
+  {
+   "who": "N",
+   "text": "She'd had what she called a smoker's cough for ten years. Then the stairs became a mountain.",
+   "a": 7.12,
+   "b": 14.14
+  },
+  {
+   "who": "O",
+   "text": "I'm not unfit. The stairs got longer.",
+   "a": 14.39,
+   "b": 17.4
+  },
+  {
+   "who": "N",
+   "text": "Your lungs are like millions of tiny balloons.",
+   "a": 17.646,
+   "b": 19.99
+  },
+  {
+   "who": "N",
+   "text": "Years of smoke break them and clog the tubes. Air gets in, but it can't get back out, so there's no room for a fresh breath.",
+   "a": 20.24,
+   "b": 27.99
+  },
+  {
+   "who": "N",
+   "text": "Her doctor gave her inhalers, and said the big one is to stop smoking.",
+   "a": 28.24,
+   "b": 33.09
+  },
+  {
+   "who": "O",
+   "text": "At my age?",
+   "a": 33.338,
+   "b": 34.36
+  },
+  {
+   "who": "N",
+   "text": "At any age. She quit. Send this to someone with a smoker's cough.",
+   "a": 34.611,
+   "b": 39.09
+  }
+ ]
+}

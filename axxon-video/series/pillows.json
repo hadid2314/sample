@@ -1,0 +1,77 @@
+{
+ "dur": 46.54,
+ "lines": [
+  {
+   "who": "N",
+   "text": "Every week, my grandad added one more pillow.",
+   "a": 0,
+   "b": 3.13
+  },
+  {
+   "who": "O",
+   "text": "I just like being tall in bed.",
+   "a": 3.381,
+   "b": 5.49
+  },
+  {
+   "who": "N",
+   "text": "By week four he was basically sleeping standing up.",
+   "a": 5.743,
+   "b": 9.42
+  },
+  {
+   "who": "N",
+   "text": "Then at two in the morning he woke up gasping, like he was drowning.",
+   "a": 9.674,
+   "b": 13.62
+  },
+  {
+   "who": "O",
+   "text": "Open the window! I need air!",
+   "a": 13.865,
+   "b": 17.28
+  },
+  {
+   "who": "N",
+   "text": "His ankles were so puffy his socks left trenches.",
+   "a": 17.529,
+   "b": 21.43
+  },
+  {
+   "who": "N",
+   "text": "His heart is a pump, and it got tired.",
+   "a": 21.678,
+   "b": 24.6
+  },
+  {
+   "who": "N",
+   "text": "Water backs up behind a slow pump. Standing, it sinks to your ankles. Lie flat, and it floods your lungs.",
+   "a": 24.853,
+   "b": 32.2
+  },
+  {
+   "who": "N",
+   "text": "The pillows were him keeping his head above water.",
+   "a": 32.447,
+   "b": 35.31
+  },
+  {
+   "who": "N",
+   "text": "Doctors gave him tablets to wee it off, and medicine to help the pump.",
+   "a": 35.556,
+   "b": 39.55
+  },
+  {
+   "who": "O",
+   "text": "I miss my tower.",
+   "a": 39.796,
+   "b": 41.27
+  },
+  {
+   "who": "N",
+   "text": "Count your grandparents' pillows. Then send them this.",
+   "a": 41.525,
+   "b": 44.79
+  }
+ ]
+}

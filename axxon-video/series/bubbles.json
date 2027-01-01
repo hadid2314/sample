@@ -1,0 +1,71 @@
+{
+ "dur": 46.78,
+ "lines": [
+  {
+   "who": "N",
+   "text": "My little boy woke up looking like he'd lost a boxing match.",
+   "a": 0,
+   "b": 3.44
+  },
+  {
+   "who": "O",
+   "text": "I didn't fight anyone. Promise.",
+   "a": 3.692,
+   "b": 5.84
+  },
+  {
+   "who": "N",
+   "text": "We blamed hay fever. Then his socks left deep dents, and his tummy got round.",
+   "a": 6.086,
+   "b": 11.78
+  },
+  {
+   "who": "N",
+   "text": "Then he shouted from the toilet.",
+   "a": 12.025,
+   "b": 13.98
+  },
+  {
+   "who": "O",
+   "text": "Mum! My wee has bubble bath in it!",
+   "a": 14.229,
+   "b": 17.08
+  },
+  {
+   "who": "N",
+   "text": "That foam was the clue.",
+   "a": 17.329,
+   "b": 18.98
+  },
+  {
+   "who": "N",
+   "text": "Your kidneys are tiny sieves. They keep the good stuff in. His started leaking protein.",
+   "a": 19.234,
+   "b": 25.22
+  },
+  {
+   "who": "N",
+   "text": "Protein is like a sponge that holds water in your blood. Lose it, and water sneaks into your eyes, your tummy and your legs.",
+   "a": 25.473,
+   "b": 33.42
+  },
+  {
+   "who": "N",
+   "text": "The doctor tested his wee and started medicine. The puffiness went down.",
+   "a": 33.675,
+   "b": 38.24
+  },
+  {
+   "who": "O",
+   "text": "Can I still have bubble bath?",
+   "a": 38.495,
+   "b": 39.83
+  },
+  {
+   "who": "N",
+   "text": "Puffy eyes and frothy wee? Get the wee tested. Send this to a parent.",
+   "a": 40.079,
+   "b": 45.03
+  }
+ ]
+}

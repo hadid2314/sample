@@ -1,0 +1,77 @@
+{
+ "dur": 44.78,
+ "lines": [
+  {
+   "who": "N",
+   "text": "My best friend nearly died at a wedding. Because of a sauce.",
+   "a": 0,
+   "b": 4.55
+  },
+  {
+   "who": "O",
+   "text": "No peanut in this? Amazing. I'm having six.",
+   "a": 4.797,
+   "b": 7.81
+  },
+  {
+   "who": "N",
+   "text": "There was peanut in it.",
+   "a": 8.062,
+   "b": 9.45
+  },
+  {
+   "who": "O",
+   "text": "Why do my lips feel massive?",
+   "a": 9.704,
+   "b": 11.52
+  },
+  {
+   "who": "N",
+   "text": "Two minutes later he sounded like a squeaky toy. Then his legs gave up.",
+   "a": 11.768,
+   "b": 16.37
+  },
+  {
+   "who": "N",
+   "text": "Someone said, give him a hay fever tablet. Absolutely not.",
+   "a": 16.623,
+   "b": 20.0
+  },
+  {
+   "who": "N",
+   "text": "Adrenaline pen. Outer thigh. Straight through his best trousers.",
+   "a": 20.249,
+   "b": 24.04
+  },
+  {
+   "who": "N",
+   "text": "Then 999, lie him down, and a second pen after five minutes if he's no better.",
+   "a": 24.288,
+   "b": 29.16
+  },
+  {
+   "who": "N",
+   "text": "His body thought one peanut was an army, and hit every alarm at once.",
+   "a": 29.409,
+   "b": 33.48
+  },
+  {
+   "who": "N",
+   "text": "His blood vessels went floppy and his airways swelled shut. The pen fights both.",
+   "a": 33.729,
+   "b": 38.27
+  },
+  {
+   "who": "O",
+   "text": "I only had six.",
+   "a": 38.524,
+   "b": 39.68
+  },
+  {
+   "who": "N",
+   "text": "Send this to the friend who never asks what's in the sauce.",
+   "a": 39.927,
+   "b": 43.03
+  }
+ ]
+}
