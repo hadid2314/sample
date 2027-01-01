@@ -1,0 +1,71 @@
+{
+ "dur": 68,
+ "lines": [
+  {
+   "who": "Sam",
+   "text": "It's one in the morning. I've read this page on pulmonary embolism four times, and I still don't get it.",
+   "a": 0,
+   "b": 6.7
+  },
+  {
+   "who": "Axxon",
+   "text": "Because you're memorising a list. I'm Axxon. Let's follow what actually happens, one step at a time.",
+   "a": 6.999,
+   "b": 13.63
+  },
+  {
+   "who": "Sam",
+   "text": "Fine. Nine days after a knee operation, a man is suddenly breathless. But his chest sounds clear. How?",
+   "a": 13.935,
+   "b": 22.33
+  },
+  {
+   "who": "Axxon",
+   "text": "Since the operation he's barely moved. Blood pools in his leg, and a clot forms.",
+   "a": 22.634,
+   "b": 28.22
+  },
+  {
+   "who": "Axxon",
+   "text": "A piece breaks off, travels to the heart, gets pumped into the lungs, and jams an artery.",
+   "a": 28.517,
+   "b": 34.24
+  },
+  {
+   "who": "Axxon",
+   "text": "Air still moves in and out, so you hear nothing odd. But that part of the lung has no blood to pick up oxygen.",
+   "a": 34.541,
+   "b": 41.35
+  },
+  {
+   "who": "Axxon",
+   "text": "The blood is pushed elsewhere. Now there's too much for the air there, so his oxygen falls.",
+   "a": 41.649,
+   "b": 48.17
+  },
+  {
+   "who": "Sam",
+   "text": "Oh! The lungs have air. The blood just can't meet it.",
+   "a": 48.473,
+   "b": 52.66
+  },
+  {
+   "who": "Axxon",
+   "text": "Exactly. Now you don't have to memorise it.",
+   "a": 52.965,
+   "b": 54.69
+  },
+  {
+   "who": "Axxon",
+   "text": "That's AXXON. The why, step by step, then questions on a patient. It's free, with no account needed.",
+   "a": 54.986,
+   "b": 62.18
+  },
+  {
+   "who": "Axxon",
+   "text": "study.axxonhero.com",
+   "a": 62.477,
+   "b": 64.98
+  }
+ ]
+}
